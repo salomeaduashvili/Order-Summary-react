@@ -5,10 +5,12 @@
 creating the Order Summary component. Design maching original Frontend Mentor Order Summary.
 This version is implemented using React, with clean component structure and simple styling.
 
+
 ## ⚙️ Built With
 
 - React: Vite
 - CSS 🎨
+
 
 ## 🧩 Component Breakdown
 
@@ -28,10 +30,11 @@ App.jsx
 
 - Renders the Card component and centers it on the page.
 
+
 ## 🚀 URL/Live page:
 
 - Deployed on Vercel.
-- Link:
+- Link: https://order-summary-react-nine.vercel.app/
 
 ---
 
